@@ -1,0 +1,39 @@
+.card {
+  background: #111827;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.25s ease;
+  border: 1px solid #1f2937;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+  border-color: #3b82f6;
+}
+
+.trainNumber {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #60a5fa;
+  margin-bottom: 0.75rem;
+}
+
+.route {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #f1f5f9;
+  margin-bottom: 1rem;
+}
+
+.departure, .duration {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 0.5rem;
+}
+
+.departure span, .duration span {
+  font-weight: 600;
+  color: #cbd5e1;
+}
