@@ -41,3 +41,26 @@
 .searchInput::placeholder {
   color: #64748b;
 }
+
+.list {
+  display: flex;
+  flex-direction: column;
+  /* ТУТ ЗМІНА: Збільшено відступ між картками потягів */
+  gap: 2.5rem; 
+  padding: 1rem 0;
+}
+
+.trainNumber {
+  color: #8b5cf6; /* Насичений фіолетовий */
+  font-size: 1.5rem;
+  font-weight: 700;
+  /* Додамо легке світіння, щоб пасувало до загального стилю */
+  text-shadow: 0 0 10px rgba(139, 92, 246, 0.5); 
+  margin-bottom: 0.5rem;
+}
+
+/* Якщо хочеш, щоб при наведенні він ставав ще яскравішим */
+.card:hover .trainNumber {
+  color: #a78bfa; 
+  text-shadow: 0 0 15px rgba(139, 92, 246, 0.8);
+}

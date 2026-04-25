@@ -1,39 +1,61 @@
 .card {
   background: #111827;
   border-radius: 1.25rem;
-  padding: 1.5rem;
+  padding: 1.8rem; /* Трохи збільшив падінги */
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
-  transition: all 0.25s ease;
+  transition: all 0.3s ease;
   border: 1px solid #1f2937;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
 }
 
 .card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
-  border-color: #3b82f6;
+  transform: translateY(-6px); /* Трохи вище піднімається */
+  /* Фіолетовий неон навколо всієї картки */
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.25);
+  border-color: #8b5cf6;
 }
 
 .trainNumber {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #60a5fa;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #8b5cf6; /* Твій фіолетовий */
   margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+  /* Легке фіолетове світіння тексту */
+  text-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+.card:hover .trainNumber {
+  color: #a78bfa; /* Стає світлішим при наведенні */
+  text-shadow: 0 0 15px rgba(139, 92, 246, 0.6);
 }
 
 .route {
-  font-size: 1.15rem;
-  font-weight: 500;
+  font-size: 1.2rem;
+  font-weight: 600;
   color: #f1f5f9;
-  margin-bottom: 1rem;
+  margin-bottom: 1.2rem;
 }
 
 .departure, .duration {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: #94a3b8;
-  margin-top: 0.5rem;
+  margin-top: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .departure span, .duration span {
   font-weight: 600;
   color: #cbd5e1;
+}
+
+/* Додамо акцент на стрілочку в маршруті */
+.route span {
+  color: #8b5cf6;
+  margin: 0 0.5rem;
 }
