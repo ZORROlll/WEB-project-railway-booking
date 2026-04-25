@@ -1,0 +1,23 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+.title {
+  color: #f1f5f9;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.trainInfo {
+  background: #111827;
+  padding: 1rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #1f2937;
+  color: #e2e8f0;
+}
+.error {
+  text-align: center;
+  color: #ef4444;
+  padding: 2rem;
+}

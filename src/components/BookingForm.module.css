@@ -1,0 +1,54 @@
+.form {
+  background: #111827;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #1f2937;
+}
+.title {
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+.field {
+  margin-bottom: 1rem;
+}
+.field label {
+  display: block;
+  color: #94a3b8;
+  margin-bottom: 0.3rem;
+}
+.field input {
+  width: 100%;
+  padding: 0.6rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  color: #e2e8f0;
+}
+.field input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+.errorInput {
+  border-color: #ef4444 !important;
+}
+.error {
+  color: #ef4444;
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+  display: block;
+}
+.submitBtn {
+  width: 100%;
+  background: #3b82f6;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.submitBtn:hover {
+  background: #2563eb;
+}
