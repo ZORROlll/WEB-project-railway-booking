@@ -1,0 +1,30 @@
+.container {
+  margin-bottom: 1.5rem;
+}
+.title {
+  color: #e2e8f0;
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+.wagonList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.wagonButton {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 0.6rem 1.2rem;
+  border-radius: 2rem;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.wagonButton:hover {
+  background: #334155;
+}
+.active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+}
